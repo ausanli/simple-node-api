@@ -1,0 +1,87 @@
+# =====================
+# Dependencies
+# =====================
+node_modules/
+bower_components/
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================
+# Runtime data / caches
+# =====================
+pids/
+*.pid
+*.seed
+*.pid.lock
+.cache/
+.eslintcache
+.stylelintcache
+
+# =====================
+# Build outputs
+# =====================
+dist/
+build/
+out/
+lib/
+coverage/
+.nyc_output/
+
+# =====================
+# Environment files
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# OS / Editor junk
+# =====================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =====================
+# TypeScript
+# =====================
+*.tsbuildinfo
+
+# =====================
+# Package manager files
+# =====================
+# Keep lockfiles (recommended) – comment these out if you *don't* want them tracked
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# =====================
+# Next.js / Nuxt / common frameworks
+# =====================
+.next/
+.nuxt/
+.output/
+.vercel/
+.netlify/
+
+# =====================
+# Serverless / cloud
+# =====================
+.serverless/
+.firebase/
+*.local
+
+# =====================
+# Mac/Linux/Windows misc
+# =====================
+*.orig
