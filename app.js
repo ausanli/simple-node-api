@@ -1,13 +1,23 @@
 const express = require("express");
+const bodyParser = require("body-parser");
+const adminRoutes = require("./routes/admin");
+const shopRoutes = require("./routes/shop");
+
 const app = express();
+
+app.use("/admin", adminRoutes);
+app.use(shopRoutes);
+app.use(bodyParser.urlencoded());
+
 app.use("/users", (req, res, next) => {
   console.log("first middleware");
   res.send("<ul><li>User 1</li><li>User 2</li></ul>");
 });
-app.use("/", (req, res, next) => {
-  console.log("second middleware");
-  res.send("<h1>My second middleware</h1>");
+
+app.use((req, res, next) => {
+  res.status(404).send("<h1>Page Not Found</h1>");
 });
+
 app.listen(3000);
 
 // const server = http.createServer((req, res) => {
